@@ -1,5 +1,5 @@
 #include <Geode/Geode.hpp>
-#include "PlayPhysics.hpp"
+#include "physics/PlayPhysics.hpp"
 
 using namespace geode::prelude;
 
